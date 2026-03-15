@@ -1,0 +1,214 @@
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#081c3a;
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+/* GALAXY */
+
+#galaxy{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:url("https://www.transparenttextures.com/patterns/stardust.png");
+animation:stars 100s linear infinite;
+z-index:-1;
+}
+
+@keyframes stars{
+from{background-position:0 0}
+to{background-position:2000px 2000px}
+}
+
+/* LOGIN */
+
+#login{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+padding:40px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+
+.date{
+display:flex;
+gap:10px;
+justify-content:center;
+}
+
+input{
+padding:10px;
+border-radius:10px;
+border:none;
+text-align:center;
+width:80px;
+}
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:20px;
+background:#ff7aa2;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+opacity:0.8;
+}
+
+/* MAIN */
+
+#main{
+display:none;
+}
+
+.page{
+display:none;
+height:100vh;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.page.active{
+display:flex;
+}
+
+/* CHARACTER */
+
+.character{
+width:200px;
+animation:float 3s infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0)}
+}
+
+/* MEMORIES */
+
+.memoryBox{
+width:320px;
+height:320px;
+overflow:hidden;
+border-radius:20px;
+box-shadow:0 0 25px rgba(255,255,255,0.4);
+}
+
+.memoryBox img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* CANDLE */
+
+#candle{
+display:none;
+height:100vh;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.cake{
+width:120px;
+height:80px;
+background:pink;
+border-radius:10px;
+position:relative;
+}
+
+#flame{
+width:20px;
+height:30px;
+background:orange;
+border-radius:50%;
+position:absolute;
+top:-30px;
+left:50%;
+transform:translateX(-50%);
+animation:flicker 0.3s infinite;
+}
+
+@keyframes flicker{
+0%{opacity:1}
+50%{opacity:0.5}
+100%{opacity:1}
+}
+
+/* GIFT */
+
+#gift{
+display:none;
+height:100vh;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.gift{
+width:120px;
+height:120px;
+cursor:pointer;
+position:relative;
+}
+
+.box{
+width:100%;
+height:100%;
+background:red;
+border-radius:10px;
+}
+
+.lid{
+width:100%;
+height:30px;
+background:darkred;
+position:absolute;
+top:-30px;
+transition:1s;
+}
+
+.gift.open .lid{
+transform:translateY(-60px);
+}
+
+/* VIDEO */
+
+video{
+border-radius:10px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.character{
+width:150px;
+}
+
+.memoryBox{
+width:250px;
+height:250px;
+}
+
+video{
+width:90%;
+}
+
+}

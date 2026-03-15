@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Birthday Surprise</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="galaxy"></div>
+
+<!-- LOGIN -->
+
+<div id="login">
+
+<div class="card">
+
+<h2>Enter Birthday 🎂</h2>
+
+<div class="date">
+
+<input id="day" placeholder="DD">
+<input id="month" placeholder="MM">
+<input id="year" placeholder="YYYY">
+
+<button onclick="checkDate()">Enter</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CANDLE -->
+
+<section id="candle">
+
+<h2>Blow the candle 🎂</h2>
+
+<div class="cake">
+<div id="flame"></div>
+</div>
+
+<p>Tiup microphone kamu</p>
+
+</section>
+
+<!-- GIFT -->
+
+<section id="gift">
+
+<div class="gift" onclick="openGift()">
+<div class="lid"></div>
+<div class="box"></div>
+</div>
+
+<p>Open your gift 🎁</p>
+
+</section>
+
+<!-- MAIN -->
+
+<div id="main">
+
+<section class="page active">
+
+<img src="images/karakter.png" class="character">
+
+<h1>Happy Birthday 🎉</h1>
+
+<p id="typing"></p>
+
+<button onclick="nextPage()">Continue</button>
+
+</section>
+
+<section class="page">
+
+<h2>Our Memories 📸</h2>
+
+<div class="memoryBox">
+<img id="memoryPhoto" src="images/foto1.jpg">
+</div>
+
+<button onclick="nextPage()">Next</button>
+
+</section>
+
+<section class="page">
+
+<h2>A Message For You 💙</h2>
+
+<p>
+
+Terima kasih sudah hadir di hidupku  
+Semoga semua impianmu tercapai  
+Dan kamu selalu bahagia  
+
+</p>
+
+<button onclick="showVideo()">Open Surprise</button>
+
+</section>
+
+<section class="page">
+
+<h2>Special Video 🎥</h2>
+
+<video id="mainVideo" controls width="600">
+<source src="video/surprise.mp4">
+</video>
+
+</section>
+
+</div>
+
+<!-- MUSIC -->
+
+<audio id="musicCandle" loop src="music/candle.mp3"></audio>
+<audio id="musicGift" loop src="music/gift.mp3"></audio>
+<audio id="musicBirthday" loop src="music/happybirthday.mp3"></audio>
+<audio id="musicMemories" loop src="music/memories.mp3"></audio>
+<audio id="musicMessage" loop src="music/message.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
